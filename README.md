@@ -104,10 +104,6 @@ VM-based hosting at edge locations worldwide. Persistent compute with no cold st
 
 **Frontend only:** Netlify or Cloudflare Pages.
 
-**High traffic, cost sensitive:** Cloudflare Pages.
-
-**Persistent processes or WebSockets:** Fly.io or Render.
-
 **Moving off Heroku:** Railway or Kuberns.
 
 ---
